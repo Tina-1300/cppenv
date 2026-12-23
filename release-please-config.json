@@ -2,6 +2,7 @@
   "release-type": "simple",
   "include-v-in-tag": true,
   "changelog-path": "CHANGELOG.md",
+  "pull-request-header": "🚀 A new version is ready for release!",
   "packages": {
     ".": {
       "release-type": "simple",
